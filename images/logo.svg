@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Gram UPI Gateway">
+  <rect width="1000" height="1000" fill="#F20000"/>
+  <g transform="translate(500 500) scale(1.08) translate(-467 -507)" fill="#FFFFFF">
+    <!-- speed lines -->
+    <path d="M174 358 H300 V409 H174 A25.5 25.5 0 0 1 174 358 Z"/>
+    <path d="M131 432 H300 V484 H131 A26 26 0 0 1 131 432 Z"/>
+    <path d="M94 507 H300 V559 H94 A26 26 0 0 1 94 507 Z"/>
+    <!-- C -->
+    <path d="M470 215 H585
+             C705 215 792 285 792 358 V364
+             C792 390 772 406 748 406 H716
+             C694 406 678 393 664 368
+             C650 343 618 328 565 328 H488
+             C398 328 343 360 343 495 V505
+             C343 640 380 675 470 675 H553
+             C598 675 628 664 648 643
+             L782 693
+             C745 752 668 800 553 800 H466
+             C300 800 212 708 197 560
+             L194 505
+             C196 330 280 215 470 215 Z"/>
+    <!-- lightning -->
+    <path d="M562 378 L655 471 L635 490 L743 565 L712 591 L866 722 L644 639 L676 617 L535 562 L581 530 L423 474 Z"
+          stroke="#F20000" stroke-width="10" stroke-linejoin="miter" paint-order="stroke"/>
+  </g>
+</svg>
